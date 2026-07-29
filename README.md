@@ -1,1 +1,1 @@
-#deepfake dwtection
+#deepfake detection
